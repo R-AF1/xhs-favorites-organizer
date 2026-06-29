@@ -1,0 +1,12 @@
+node_modules/
+work/
+outputs/
+*.log
+*.tmp
+*.zip
+xhs-edge-profile/
+xhs-profile/
+*favorites_list.json
+*classification.json
+*progress.json
+*boards.json
